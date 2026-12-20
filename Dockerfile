@@ -12,5 +12,5 @@ RUN curl -L "https://github.com/rfzz-fvy/vespera-maia-server/releases/download/1
 
 COPY app.py .
 
-EXPOSE 10000
-CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "10000"]
+EXPOSE 8000
+CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]
